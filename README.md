@@ -4,9 +4,6 @@
 
 # 🧠 SYNAPSE-OS: The Neuro-Digital Operating System
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **"Zihnini özgür bırak, sistem senin yerine hatırlasın."**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
